@@ -129,7 +129,8 @@ diana_nasa_spaceapps2025/
 ## Team
 
 <p align="center">
-  <img src="docs/img/team.jpg" alt="The DIANA team with their awards at UNAQ" width="60%">
+  <img src="docs/img/team.jpg" alt="The DIANA team with their awards in front of a turbofan engine at UNAQ" height="380">
+  <img src="docs/img/team_hackathon.jpg" alt="The DIANA team during the hackathon at UNAQ" height="380">
 </p>
 
 - Andre Zaldivar Agle
