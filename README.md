@@ -140,4 +140,4 @@ diana_nasa_spaceapps2025/
 - Jose Fernando Vivanco Benavides
 - Maria Jose Ocharte Alvarez
 
-Thanks to NASA and the Space Apps organizers, and to UNAQ for hosting the Querétaro event.
+Thanks to NASA and the Space Apps organizers, and to UNAQ for hosting the event.
