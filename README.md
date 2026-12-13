@@ -2,7 +2,7 @@
 
 A web app that classifies exoplanet candidates from NASA's Kepler and TESS catalogs with machine learning. You pick a mission dataset or type in your own observation, choose a model, and DIANA tells you whether the signal looks like a planet candidate, with a confidence score and the features that weighed most.
 
-Built for the NASA International Space Apps Challenge 2025 (October 4–5), challenge "A World Away: Hunting for Exoplanets with AI". The team won 2nd place at the event in Querétaro, hosted at the Universidad Aeronáutica en Querétaro (UNAQ).
+Built for the NASA International Space Apps Challenge 2025 (October 4–5), challenge "A World Away: Hunting for Exoplanets with AI". Space Apps runs as local events around the world, and our team won 2nd place at the Querétaro local event, hosted by the Universidad Aeronáutica en Querétaro (UNAQ).
 
 <p align="center">
   <img src="docs/img/landing.jpg" alt="DIANA landing page" width="85%">
